@@ -1,0 +1,52 @@
+.header{
+    position: absolute;
+    width: 100%;
+    color: white;
+}
+
+.navbar{
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &__logo{        
+        font-size: 26px;
+        font-family: Lora;
+    }
+    &__collection{
+        display: flex;
+        text-decoration: none;
+        gap: 40px;
+    }
+    &__item{
+        font-family: Oxygen;
+        font-weight: 400;
+        line-height: 20px   ;
+    }
+}
+
+
+
+
+
+
+@media (max-width:900px) {
+    .navbar{
+        &__collection{
+            display: none;
+        }
+        &__options{
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: white;
+            border-top: 1px solid #ddd;
+            padding: 14px;
+            justify-content: space-evenly;
+        }
+          &__menu{
+            display: block;
+        }
+    }
+}

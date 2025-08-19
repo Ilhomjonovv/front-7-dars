@@ -1,0 +1,84 @@
+.footer {
+  background: url("../assets/IMAGE\ \(13\).png") no-repeat center center/cover;
+  padding: 20px 0;
+  color: #fff;
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6); // kuchliroq qora overlay
+  }
+
+  .container {
+    position: relative;
+    z-index: 2;
+  }
+
+  &-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__logo {
+    font-size: 20px;
+    font-weight: 400;
+    font-family: Lora;
+  }
+
+  &__collection {
+    display: flex;
+    gap: 25px;
+
+    .footer__item {
+      list-style: none;
+
+      a {
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        font-size: 14px;
+        transition: color 0.2s ease;
+
+        &:hover {
+          color: #fff;
+        }
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+@media (max-width:900px) {
+    .footer{
+        &__collection{
+            display: none;
+        }
+        &__options{
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: white;
+            border-top: 1px solid #ddd;
+            padding: 14px;
+            justify-content: space-evenly;
+        }
+          &__menu{
+            display: block;
+        }
+    }
+}
+
+
+
+
+
+
